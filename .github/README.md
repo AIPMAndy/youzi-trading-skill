@@ -77,3 +77,7 @@ MIT License - 详见 [LICENSE](../LICENSE) 文件
 **Andy** - AI产品专家
 - 微信：AI PMAndy
 - GitHub: [@AIPMAndy](https://github.com/AIPMAndy)
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
